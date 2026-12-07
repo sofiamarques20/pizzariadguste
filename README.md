@@ -1,26 +1,46 @@
-# Pizzariadguste
+# 🍕 D'Guste Pizzaria Artesanal
 
-https://sofiamarques20.github.io/dguste-pizzaria/
+Site desenvolvido para a **D'Guste Pizzaria Artesanal**, com o objetivo de apresentar o cardápio, facilitar o contato com os clientes e proporcionar uma experiência de navegação moderna e intuitiva.
 
-This project was built with [Lovable](https://lovable.dev).
+## 🌐 Acesse o projeto
 
-**Live app**: https://pizzariadguste.lovable.app
+**Site publicado:** https://dgustecombr.lovable.app/
 
-## Build with Lovable
+## ✨ Funcionalidades
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/cd262020-ed1c-4b0f-8daa-50128ac43e92).
+- Apresentação da pizzaria.
+- Cardápio organizado por categorias.
+- Carrinho de compras.
+- Personalização dos pedidos.
+- Finalização do pedido pelo WhatsApp.
+- Layout responsivo para celulares e computadores.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## 🛠️ Tecnologias e ferramentas
 
-## Development
+- TypeScript
+- Lovable
+- GitHub
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## 💻 Executando o projeto localmente
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+É necessário ter Node.js e npm instalados.
+
+```bash
+git clone https://github.com/sofiamarques20/pizzariadguste.git
+
+cd pizzariadguste
+
+npm install
+
 npm run dev
 ```
+
+## 🤖 Desenvolvimento
+
+Projeto desenvolvido com auxílio de inteligência artificial por meio da plataforma Lovable, com personalização, ajustes e acompanhamento do código.
+
+O repositório é sincronizado com o Lovable, permitindo acompanhar as alterações realizadas no projeto.
+
+---
+
+**Projeto de portfólio — Desenvolvimento Web.**
