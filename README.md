@@ -1,4 +1,5 @@
 # 🍕 D'Guste Pizzaria Artesanal
+![Preview do site D'Guste](preview-dguste.png)
 
 Site desenvolvido para a **D'Guste Pizzaria Artesanal**, com o objetivo de apresentar o cardápio, facilitar o contato com os clientes e proporcionar uma experiência de navegação moderna e intuitiva.
 
