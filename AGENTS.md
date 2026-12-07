@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All editable business data (contacts, hours, flavors, prices, sizes, images) lives in src/config/pizzaria.ts — single place for the owner to update.
+- Order math and WhatsApp message live in src/lib/order.ts with tests in src/test/order.test.ts — keeps the rules testable outside the UI.
+- Cart state is a React context persisted to localStorage (no backend) — orders are confirmed by the pizzeria on WhatsApp.
