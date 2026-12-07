@@ -4,7 +4,7 @@ Site desenvolvido para a **D'Guste Pizzaria Artesanal**, com o objetivo de apres
 
 ## 🌐 Acesse o projeto
 
-**Site publicado:** https://dgustecombr.lovable.app/
+**Site publicado:** (https://pizzariadguste.lovable.app/)
 
 ## ✨ Funcionalidades
 
