@@ -33,3 +33,4 @@ use the editor.
 - All editable business data (contacts, hours, flavors, prices, sizes, images) lives in src/config/pizzaria.ts — single place for the owner to update.
 - Order math and WhatsApp message live in src/lib/order.ts with tests in src/test/order.test.ts — keeps the rules testable outside the UI.
 - Cart state is a React context persisted to localStorage (no backend) — orders are confirmed by the pizzeria on WhatsApp.
+- Netlify hosting: vite.config.ts adds @netlify/vite-plugin-tanstack-start and sets nitro:false only when NETLIFY/DEPLOY_TARGET=netlify — Lovable builds keep their pinned Cloudflare output.

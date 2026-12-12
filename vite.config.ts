@@ -8,6 +8,12 @@
 // hosting already compresses at the edge.
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import netlify from "@netlify/vite-plugin-tanstack-start";
+
+// Netlify sets NETLIFY=true during its builds. There, the Netlify plugin owns the server
+// output (Netlify Functions) and Nitro/Cloudflare is turned off. Everywhere else (Lovable
+// preview and publish) the default Lovable setup is kept untouched.
+const isNetlify = process.env["NETLIFY"] === "true" || process.env["DEPLOY_TARGET"] === "netlify";
 
 export default defineConfig({
   tanstackStart: {
@@ -15,4 +21,5 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  ...(isNetlify ? { nitro: false as const, plugins: [netlify()] } : {}),
 });

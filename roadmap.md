@@ -1,0 +1,1 @@
+- [x] Preparar hospedagem no Netlify
