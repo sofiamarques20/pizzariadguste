@@ -6,7 +6,7 @@ Site desenvolvido para a **D'Guste Pizzaria Artesanal**, com o objetivo de apres
 
 ## 🌐 Acesse o projeto
 
-**Site publicado:** https://pizzariadguste.lovable.app/
+**Site publicado:** https://dguste-pizzaria.netlify.app/
 
 ## ✨ Funcionalidades
 
@@ -16,14 +16,26 @@ Site desenvolvido para a **D'Guste Pizzaria Artesanal**, com o objetivo de apres
 - Personalização dos pedidos.
 - Finalização dos pedidos pelo WhatsApp.
 - Layout responsivo para celulares e computadores.
+  
+🛠️ Tecnologias e ferramentas
 
-## 🛠️ Tecnologias e ferramentas
+Linguagens:
 
 - TypeScript
 - CSS
+
+Bibliotecas e frameworks:
+
+- React
 - Tailwind CSS
-- Lovable
-- GitHub
+- TanStack Start
+
+Ferramentas e plataformas:
+
+- Lovable – auxílio no desenvolvimento do projeto com IA.
+- GitHub – armazenamento e versionamento do código.
+- Vite – ferramenta de build do projeto.
+- Netlify – hospedagem e publicação do site.
 
 ## 🎨 Identidade visual
 
